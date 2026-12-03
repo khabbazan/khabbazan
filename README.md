@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/khabbazan"><img src="https://img.shields.io/badge/LinkedIn-khabbazan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://scholar.google.com/citations?user=rxl8JSsAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Alireza_Khabbazan-34A853?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
   <a href="https://huggingface.co/arkhabbazan"><img src="https://img.shields.io/badge/Hugging_Face-arkhabbazan-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+  <img src="https://img.shields.io/github/stars/khabbazan?affiliations=OWNER&style=flat-square&logo=github&label=total%20stars&color=555555" alt="Total stars"/>
   <img src="https://komarev.com/ghpvc/?username=khabbazan&style=flat-square&color=555555&label=profile+views" alt="Profile views"/>
 </p>
 
@@ -39,3 +40,4 @@
 - **Improving the clarity of questions in Community Question Answering networks** — *Journal of Intelligent Information Systems*, 2024 · [DOI](https://doi.org/10.1007/s10844-024-00847-y)
 - **Classifying the clarity of questions in CQA networks: A topic based approach** — *AUT Journal of Electrical Engineering*, 2023 · [DOI](https://doi.org/10.22060/eej.2022.21287.5468)
 - **A topic based method to classify the question clarity in CQA networks** — *IKT 2021 (IEEE)* · [DOI](https://doi.org/10.1109/IKT54664.2021.9685163)
+- **Environmental sound classification using clustering and deep convolutional neural networks** — *4th CEIT Conference*, 2020 · [Civilica](https://civilica.com/doc/1238766/)
