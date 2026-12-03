@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="195" viewBox="0 0 240 195">
+  <style>
+    .num { font: 700 28px 'Segoe UI', Ubuntu, sans-serif; fill: #C9D1D9; }
+    .lbl { font: 700 14px 'Segoe UI', Ubuntu, sans-serif; fill: #58A6FF; }
+    .sub { font: 400 12px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; }
+  </style>
+  <g transform="translate(120,71)">
+    <circle r="40" fill="none" stroke="#58A6FF" stroke-width="5" transform="rotate(-90)" stroke-dasharray="223.3 28" stroke-dashoffset="-14"/>
+    <path transform="translate(0,-40) scale(0.62)" fill="#58A6FF"
+      d="M0,-16 L4.7,-6.5 L15.2,-4.9 L7.6,2.5 L9.4,13 L0,8 L-9.4,13 L-7.6,2.5 L-15.2,-4.9 L-4.7,-6.5 Z"/>
+    <text class="num" y="10" text-anchor="middle">14</text>
+  </g>
+  <text class="lbl" x="120" y="140" text-anchor="middle">Total Stars</text>
+  <text class="sub" x="120" y="165" text-anchor="middle">Across all repos</text>
+</svg>
