@@ -22,7 +22,9 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=khabbazan&hide_border=true&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+  <img width="32%" src="https://streak-stats.demolab.com?user=khabbazan&hide_border=true&theme=transparent&card_width=240&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&hide_current_streak=true&hide_longest_streak=true" alt="Total contributions"/>
+  <img width="32%" src="./stars.svg" alt="Total stars"/>
+  <img width="32%" src="https://streak-stats.demolab.com?user=khabbazan&hide_border=true&theme=transparent&card_width=240&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&hide_total_contributions=true&hide_current_streak=true" alt="Longest streak"/>
 </p>
 
 ### 🚀 Selected work
