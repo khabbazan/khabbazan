@@ -31,6 +31,7 @@
 | Project | What it does |
 |---|---|
 | [**ring-mcp**](https://github.com/khabbazan/ring-mcp) | Read-only MCP server for Iran's Ring classifieds |
+| [**cinematicket-mcp**](https://github.com/khabbazan/cinematicket-mcp) | Read-only MCP server for Cinematicket: films, showtimes, reviews |
 | [**ocr-captcha-router**](https://github.com/khabbazan/ocr-captcha-router) | Digit/math captcha router with lazy TrOCR experts |
 | [**CaptchaService**](https://github.com/khabbazan/CaptchaService) | Self-hosted OCR API for captchas (FastAPI + TrOCR) |
 | [**Mattermost-Subscriptions**](https://github.com/khabbazan/Mattermost-Subscriptions) | Real-time Mattermost sync via GraphQL subscriptions |
